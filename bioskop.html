@@ -1,10 +1,12 @@
 <!DOCTYPE html>
+<html lang="id">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Daftar Film Yang Sedang Tayang</title>
+  <title>Bioskop LIX ID</title>
   <link rel="stylesheet" href="stylebioskop.css" />
 </head>
+
 <body>
   <header>
     <div class="logo">LIX ID</div>
@@ -13,36 +15,68 @@
         <li><a href="#Home">Beranda</a></li>
         <li><a href="#Cinema">Bioskop</a></li>
         <li><a href="#LIXFun">LIX Fun</a></li>
-        <li><a href="#Ticket">Tiket</a></li>
-      </ul>  
+        <li><a href="#formPemesanan">Tiket</a></li>
+      </ul>
     </nav>
   </header>
+
   <main>
     <h1>Sedang Tayang</h1>
     <div class="film-grid">
       <div class="film-card">
-        <img src="./gambar/chainsawman.png" alt="Poster Film 1">
-        <h2>
-Chainsaw Man – The Movie: Reze Arc</h2>
-        <a href="pesantiket.html" class="btn">Pesan Tiket</a>
+        <img src="./gambar/chainsawman.png" alt="Chainsaw Man">
+        <h2>Chainsaw Man – The Movie: Reze Arc</h2>
+        <a class="btn" href="#formPemesanan">Pesan Tiket</a>
       </div>
       <div class="film-card">
-        <img src="./gambar/demonslayer.png" alt="Poster Film 2">
-        <h2>Demon Slayer: Kimetsu no Yaiba – The Movie: Infinty Castle</h2>
-      <a href="pesantiket.html" class="btn">Pesan Tiket</a>
+        <img src="./gambar/demonslayer.png" alt="Demon Slayer">
+        <h2>Demon Slayer: Kimetsu no Yaiba – Infinity Castle</h2>
+        <a class="btn" href="#formPemesanan">Pesan Tiket</a>
       </div>
       <div class="film-card">
-        <img src="./gambar/Haikyu!! _ The Dumpster Battle_.png" alt="Poster Film 3">
+        <img src="./gambar/Haikyu!! _ The Dumpster Battle_.png" alt="Haikyu!!">
         <h2>Haikyu!! The Dumpster Battle</h2>
-       <a href="pesantiket.html" class="btn">Pesan Tiket</a>
+        <a class="btn" href="#formPemesanan">Pesan Tiket</a>
       </div>
       <div class="film-card">
-        <img src="./gambar/jujutsu kaisen S02.png" alt="Poster Film 4">
-        <h2>Jujutsu Kaisen: Hidden Inventory / Premature Death - The Movie</h2>
-        <a href="pesantiket.html" class="btn">Pesan Tiket</a>
-      </div>
+        <img src="./gambar/jujutsu kaisen S02.png" alt="Jujutsu Kaisen">
+        <h2>Jujutsu Kaisen: Hidden Inventory / Premature Death</h2>
+        <a class="btn" href="#formPemesanan">Pesan Tiket</a>
       </div>
     </div>
+
+    <h1>Pesan Tiket</h1>
+
+    <form id="formPemesanan">
+      <label>Nama:</label>
+      <input type="text" id="nama">
+      <span id="error-nama" class="error"></span>
+
+      <label>Email:</label>
+      <input type="email" id="email">
+      <span id="error-email" class="error"></span>
+
+      <label>Pilih Film:</label>
+      <select id="film">
+        <option value="">-- Pilih Film --</option>
+        <option value="Chainsaw Man – Reze Arc">Chainsaw Man – Reze Arc</option>
+        <option value="Demon Slayer – Infinity Castle">Demon Slayer – Infinity Castle</option>
+        <option value="Haikyu!! The Dumpster Battle">Haikyu!! The Dumpster Battle</option>
+        <option value="Jujutsu Kaisen – The Movie">Jujutsu Kaisen – The Movie</option>
+      </select>
+      <span id="error-film" class="error"></span>
+
+      <label>Jumlah Tiket:</label>
+      <input type="number" id="jumlah" min="1" max="10">
+      <span id="error-jumlah" class="error"></span>
+
+      <p id="previewHarga">Total: Rp 0</p>
+
+      <button type="submit" id="btnPesan">Pesan</button>
+    </form>
   </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
+  

@@ -1,3 +1,4 @@
+/* ==== RESET & DASAR ==== */
 * {
   margin: 0;
   padding: 0;
@@ -6,10 +7,11 @@
 }
 
 body {
-  background-color: #1e293b ;
+  background-color: #1e293b;
   color: #333;
-
 }
+
+/* ==== HEADER ==== */
 header {
   display: flex;
   justify-content: space-between;
@@ -36,23 +38,20 @@ nav a {
   color: white;
   font-weight: bold;
   transition: color 0.3s;
-  ;
 }
 
 nav a:hover {
   color: #38bdf8;
 }
 
-body {
-  background-color: 1e293b ; 
-}
-
+/* ==== MAIN KONTEN ==== */
 main h1 {
   text-align: center;
   margin: 30px 0;
   color: white;
 }
 
+/* ==== GRID FILM ==== */
 .film-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -63,7 +62,7 @@ main h1 {
 .film-card {
   background: #f1f5f9;
   border-radius: 10px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
   text-align: center;
   padding: 20px;
   transition: transform 0.3s;
@@ -98,7 +97,7 @@ main h1 {
   background-color: #0ea5e9;
 }
 
-/* Responsive */
+/* ==== RESPONSIVE ==== */
 @media (max-width: 900px) {
   .film-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -110,12 +109,13 @@ main h1 {
     flex-direction: column;
     text-align: center;
   }
-  
+
   .film-grid {
     grid-template-columns: 1fr;
   }
 }
 
+/* ==== TOMBOL KHUSUS (opsional) ==== */
 .btn {
   display: inline-block;
   background-color: #1e293b;
@@ -132,3 +132,66 @@ main h1 {
   background-color: #314361;
 }
 
+/* ==== FORM PEMESANAN ==== */
+form {
+  max-width: 400px;
+  margin: 40px auto;
+  background: #f1f5f9;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  text-align: left;
+}
+
+form label {
+  font-weight: bold;
+  color: #1e293b;
+}
+
+form input,
+form select,
+form button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1em;
+}
+
+form button {
+  background-color: #1e293b;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+form button:hover {
+  background-color: #314058;
+}
+
+/* ==== ERROR DAN HARGA ==== */
+.error {
+  color: red;
+  font-size: 0.9em;
+  display: block;
+  min-height: 18px;
+}
+
+#previewHarga {
+  font-weight: bold;
+  color: green;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* ==== FOOTER (opsional kalau mau nanti) ==== */
+footer {
+  text-align: center;
+  padding: 15px;
+  color: #94a3b8;
+  background-color: #1e293b;
+  margin-top: 40px;
+}
